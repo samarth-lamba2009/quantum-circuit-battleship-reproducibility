@@ -1,0 +1,753 @@
+table,board,policy,level,field,value
+Table 1,5x5,Random,,board,5x5
+Table 1,5x5,Random,,policy,Random
+Table 1,5x5,Random,,L0_mean_ci,22.43 +/- 0.41
+Table 1,5x5,Random,,L1_mean_ci,31.62 +/- 0.83
+Table 1,5x5,Random,,L1_delta_vs_L0,9.20
+Table 1,5x5,Random,,L1_d,2.06
+Table 1,5x5,Random,,L1_p_value,<0.001
+Table 1,5x5,Random,,L2_mean_ci,31.14 +/- 0.67
+Table 1,5x5,Random,,L2_delta_vs_L0,8.71
+Table 1,5x5,Random,,L2_d,2.36
+Table 1,5x5,Random,,L2_p_value,<0.001
+Table 1,5x5,Random,,L3_mean_ci,28.88 +/- 0.60
+Table 1,5x5,Random,,L3_delta_vs_L0,6.45
+Table 1,5x5,Random,,L3_d,1.98
+Table 1,5x5,Random,,L3_p_value,<0.001
+Table 1,5x5,Checkerboard + follow-up,,board,5x5
+Table 1,5x5,Checkerboard + follow-up,,policy,Checkerboard + follow-up
+Table 1,5x5,Checkerboard + follow-up,,L0_mean_ci,17.65 +/- 0.62
+Table 1,5x5,Checkerboard + follow-up,,L1_mean_ci,25.29 +/- 0.94
+Table 1,5x5,Checkerboard + follow-up,,L1_delta_vs_L0,7.64
+Table 1,5x5,Checkerboard + follow-up,,L1_d,2.27
+Table 1,5x5,Checkerboard + follow-up,,L1_p_value,<0.001
+Table 1,5x5,Checkerboard + follow-up,,L2_mean_ci,25.38 +/- 0.97
+Table 1,5x5,Checkerboard + follow-up,,L2_delta_vs_L0,7.72
+Table 1,5x5,Checkerboard + follow-up,,L2_d,1.53
+Table 1,5x5,Checkerboard + follow-up,,L2_p_value,<0.001
+Table 1,5x5,Checkerboard + follow-up,,L3_mean_ci,22.43 +/- 0.72
+Table 1,5x5,Checkerboard + follow-up,,L3_delta_vs_L0,4.78
+Table 1,5x5,Checkerboard + follow-up,,L3_d,1.19
+Table 1,5x5,Checkerboard + follow-up,,L3_p_value,<0.001
+Table 1,5x5,Belief-state,,board,5x5
+Table 1,5x5,Belief-state,,policy,Belief-state
+Table 1,5x5,Belief-state,,L0_mean_ci,16.55 +/- 0.36
+Table 1,5x5,Belief-state,,L1_mean_ci,23.94 +/- 0.80
+Table 1,5x5,Belief-state,,L1_delta_vs_L0,7.39
+Table 1,5x5,Belief-state,,L1_d,2.19
+Table 1,5x5,Belief-state,,L1_p_value,<0.001
+Table 1,5x5,Belief-state,,L2_mean_ci,23.50 +/- 0.83
+Table 1,5x5,Belief-state,,L2_delta_vs_L0,6.95
+Table 1,5x5,Belief-state,,L2_d,1.70
+Table 1,5x5,Belief-state,,L2_p_value,<0.001
+Table 1,5x5,Belief-state,,L3_mean_ci,20.79 +/- 0.67
+Table 1,5x5,Belief-state,,L3_delta_vs_L0,4.24
+Table 1,5x5,Belief-state,,L3_d,1.15
+Table 1,5x5,Belief-state,,L3_p_value,<0.001
+Table 1,5x5,Greedy max-probability,,board,5x5
+Table 1,5x5,Greedy max-probability,,policy,Greedy max-probability
+Table 1,5x5,Greedy max-probability,,L0_mean_ci,16.55 +/- 0.36
+Table 1,5x5,Greedy max-probability,,L1_mean_ci,24.05 +/- 0.77
+Table 1,5x5,Greedy max-probability,,L1_delta_vs_L0,7.50
+Table 1,5x5,Greedy max-probability,,L1_d,2.13
+Table 1,5x5,Greedy max-probability,,L1_p_value,<0.001
+Table 1,5x5,Greedy max-probability,,L2_mean_ci,23.65 +/- 0.72
+Table 1,5x5,Greedy max-probability,,L2_delta_vs_L0,7.10
+Table 1,5x5,Greedy max-probability,,L2_d,1.88
+Table 1,5x5,Greedy max-probability,,L2_p_value,<0.001
+Table 1,5x5,Greedy max-probability,,L3_mean_ci,21.80 +/- 0.81
+Table 1,5x5,Greedy max-probability,,L3_delta_vs_L0,5.25
+Table 1,5x5,Greedy max-probability,,L3_d,1.31
+Table 1,5x5,Greedy max-probability,,L3_p_value,<0.001
+Table 1,10x10,Random,,board,10x10
+Table 1,10x10,Random,,policy,Random
+Table 1,10x10,Random,,L0_mean_ci,88.10 +/- 1.88
+Table 1,10x10,Random,,L1_mean_ci,104.06 +/- 1.20
+Table 1,10x10,Random,,L1_delta_vs_L0,15.96
+Table 1,10x10,Random,,L1_d,1.54
+Table 1,10x10,Random,,L1_p_value,<0.001
+Table 1,10x10,Random,,L2_mean_ci,104.30 +/- 1.29
+Table 1,10x10,Random,,L2_delta_vs_L0,16.20
+Table 1,10x10,Random,,L2_d,1.55
+Table 1,10x10,Random,,L2_p_value,<0.001
+Table 1,10x10,Random,,L3_mean_ci,100.55 +/- 1.68
+Table 1,10x10,Random,,L3_delta_vs_L0,12.45
+Table 1,10x10,Random,,L3_d,1.02
+Table 1,10x10,Random,,L3_p_value,<0.001
+Table 1,10x10,Checkerboard + follow-up,,board,10x10
+Table 1,10x10,Checkerboard + follow-up,,policy,Checkerboard + follow-up
+Table 1,10x10,Checkerboard + follow-up,,L0_mean_ci,41.48 +/- 2.13
+Table 1,10x10,Checkerboard + follow-up,,L1_mean_ci,50.25 +/- 2.24
+Table 1,10x10,Checkerboard + follow-up,,L1_delta_vs_L0,8.78
+Table 1,10x10,Checkerboard + follow-up,,L1_d,2.29
+Table 1,10x10,Checkerboard + follow-up,,L1_p_value,<0.001
+Table 1,10x10,Checkerboard + follow-up,,L2_mean_ci,54.52 +/- 1.72
+Table 1,10x10,Checkerboard + follow-up,,L2_delta_vs_L0,13.05
+Table 1,10x10,Checkerboard + follow-up,,L2_d,1.01
+Table 1,10x10,Checkerboard + follow-up,,L2_p_value,<0.001
+Table 1,10x10,Checkerboard + follow-up,,L3_mean_ci,51.58 +/- 2.35
+Table 1,10x10,Checkerboard + follow-up,,L3_delta_vs_L0,10.10
+Table 1,10x10,Checkerboard + follow-up,,L3_d,0.82
+Table 1,10x10,Checkerboard + follow-up,,L3_p_value,<0.001
+Table 1,10x10,Belief-state,,board,10x10
+Table 1,10x10,Belief-state,,policy,Belief-state
+Table 1,10x10,Belief-state,,L0_mean_ci,40.80 +/- 1.75
+Table 1,10x10,Belief-state,,L1_mean_ci,49.49 +/- 1.85
+Table 1,10x10,Belief-state,,L1_delta_vs_L0,8.69
+Table 1,10x10,Belief-state,,L1_d,2.10
+Table 1,10x10,Belief-state,,L1_p_value,<0.001
+Table 1,10x10,Belief-state,,L2_mean_ci,47.77 +/- 2.07
+Table 1,10x10,Belief-state,,L2_delta_vs_L0,6.97
+Table 1,10x10,Belief-state,,L2_d,0.58
+Table 1,10x10,Belief-state,,L2_p_value,<0.001
+Table 1,10x10,Belief-state,,L3_mean_ci,46.46 +/- 2.12
+Table 1,10x10,Belief-state,,L3_delta_vs_L0,5.66
+Table 1,10x10,Belief-state,,L3_d,0.44
+Table 1,10x10,Belief-state,,L3_p_value,<0.001
+Table 1,10x10,Greedy max-probability,,board,10x10
+Table 1,10x10,Greedy max-probability,,policy,Greedy max-probability
+Table 1,10x10,Greedy max-probability,,L0_mean_ci,40.80 +/- 1.75
+Table 1,10x10,Greedy max-probability,,L1_mean_ci,49.09 +/- 1.88
+Table 1,10x10,Greedy max-probability,,L1_delta_vs_L0,8.29
+Table 1,10x10,Greedy max-probability,,L1_d,2.16
+Table 1,10x10,Greedy max-probability,,L1_p_value,<0.001
+Table 1,10x10,Greedy max-probability,,L2_mean_ci,51.00 +/- 2.00
+Table 1,10x10,Greedy max-probability,,L2_delta_vs_L0,10.20
+Table 1,10x10,Greedy max-probability,,L2_d,0.97
+Table 1,10x10,Greedy max-probability,,L2_p_value,<0.001
+Table 1,10x10,Greedy max-probability,,L3_mean_ci,43.77 +/- 1.93
+Table 1,10x10,Greedy max-probability,,L3_delta_vs_L0,2.98
+Table 1,10x10,Greedy max-probability,,L3_d,0.25
+Table 1,10x10,Greedy max-probability,,L3_p_value,0.030
+Table 2,5x5,Random,L0,board,5x5
+Table 2,5x5,Random,L0,policy,Random
+Table 2,5x5,Random,L0,level,L0
+Table 2,5x5,Random,L0,measurement_probability,baseline
+Table 2,5x5,Random,L0,n,80
+Table 2,5x5,Random,L0,p1_wins,42
+Table 2,5x5,Random,L0,p2_wins,38
+Table 2,5x5,Random,L0,draws,0
+Table 2,5x5,Random,L0,starting_player_win_rate,0.600
+Table 2,5x5,Random,L0,win_rate_disparity,0.050
+Table 2,5x5,Random,L0,draw_rate,0.000
+Table 2,5x5,Random,L0,mirrored_start_parity,0.950
+Table 2,5x5,Random,L1,board,5x5
+Table 2,5x5,Random,L1,policy,Random
+Table 2,5x5,Random,L1,level,L1
+Table 2,5x5,Random,L1,measurement_probability,0.50
+Table 2,5x5,Random,L1,n,80
+Table 2,5x5,Random,L1,p1_wins,32
+Table 2,5x5,Random,L1,p2_wins,48
+Table 2,5x5,Random,L1,draws,0
+Table 2,5x5,Random,L1,starting_player_win_rate,0.600
+Table 2,5x5,Random,L1,win_rate_disparity,0.200
+Table 2,5x5,Random,L1,draw_rate,0.000
+Table 2,5x5,Random,L1,mirrored_start_parity,0.800
+Table 2,5x5,Random,L2,board,5x5
+Table 2,5x5,Random,L2,policy,Random
+Table 2,5x5,Random,L2,level,L2
+Table 2,5x5,Random,L2,measurement_probability,0.50
+Table 2,5x5,Random,L2,n,80
+Table 2,5x5,Random,L2,p1_wins,46
+Table 2,5x5,Random,L2,p2_wins,34
+Table 2,5x5,Random,L2,draws,0
+Table 2,5x5,Random,L2,starting_player_win_rate,0.500
+Table 2,5x5,Random,L2,win_rate_disparity,0.150
+Table 2,5x5,Random,L2,draw_rate,0.000
+Table 2,5x5,Random,L2,mirrored_start_parity,0.850
+Table 2,5x5,Random,L3,board,5x5
+Table 2,5x5,Random,L3,policy,Random
+Table 2,5x5,Random,L3,level,L3
+Table 2,5x5,Random,L3,measurement_probability,0.50
+Table 2,5x5,Random,L3,n,80
+Table 2,5x5,Random,L3,p1_wins,46
+Table 2,5x5,Random,L3,p2_wins,30
+Table 2,5x5,Random,L3,draws,4
+Table 2,5x5,Random,L3,starting_player_win_rate,0.512
+Table 2,5x5,Random,L3,win_rate_disparity,0.200
+Table 2,5x5,Random,L3,draw_rate,0.050
+Table 2,5x5,Random,L3,mirrored_start_parity,0.825
+Table 2,5x5,Checkerboard + follow-up,L0,board,5x5
+Table 2,5x5,Checkerboard + follow-up,L0,policy,Checkerboard + follow-up
+Table 2,5x5,Checkerboard + follow-up,L0,level,L0
+Table 2,5x5,Checkerboard + follow-up,L0,measurement_probability,baseline
+Table 2,5x5,Checkerboard + follow-up,L0,n,80
+Table 2,5x5,Checkerboard + follow-up,L0,p1_wins,45
+Table 2,5x5,Checkerboard + follow-up,L0,p2_wins,35
+Table 2,5x5,Checkerboard + follow-up,L0,draws,0
+Table 2,5x5,Checkerboard + follow-up,L0,starting_player_win_rate,0.562
+Table 2,5x5,Checkerboard + follow-up,L0,win_rate_disparity,0.125
+Table 2,5x5,Checkerboard + follow-up,L0,draw_rate,0.000
+Table 2,5x5,Checkerboard + follow-up,L0,mirrored_start_parity,0.875
+Table 2,5x5,Checkerboard + follow-up,L1,board,5x5
+Table 2,5x5,Checkerboard + follow-up,L1,policy,Checkerboard + follow-up
+Table 2,5x5,Checkerboard + follow-up,L1,level,L1
+Table 2,5x5,Checkerboard + follow-up,L1,measurement_probability,0.50
+Table 2,5x5,Checkerboard + follow-up,L1,n,80
+Table 2,5x5,Checkerboard + follow-up,L1,p1_wins,43
+Table 2,5x5,Checkerboard + follow-up,L1,p2_wins,37
+Table 2,5x5,Checkerboard + follow-up,L1,draws,0
+Table 2,5x5,Checkerboard + follow-up,L1,starting_player_win_rate,0.512
+Table 2,5x5,Checkerboard + follow-up,L1,win_rate_disparity,0.075
+Table 2,5x5,Checkerboard + follow-up,L1,draw_rate,0.000
+Table 2,5x5,Checkerboard + follow-up,L1,mirrored_start_parity,0.925
+Table 2,5x5,Checkerboard + follow-up,L2,board,5x5
+Table 2,5x5,Checkerboard + follow-up,L2,policy,Checkerboard + follow-up
+Table 2,5x5,Checkerboard + follow-up,L2,level,L2
+Table 2,5x5,Checkerboard + follow-up,L2,measurement_probability,0.50
+Table 2,5x5,Checkerboard + follow-up,L2,n,80
+Table 2,5x5,Checkerboard + follow-up,L2,p1_wins,36
+Table 2,5x5,Checkerboard + follow-up,L2,p2_wins,44
+Table 2,5x5,Checkerboard + follow-up,L2,draws,0
+Table 2,5x5,Checkerboard + follow-up,L2,starting_player_win_rate,0.525
+Table 2,5x5,Checkerboard + follow-up,L2,win_rate_disparity,0.100
+Table 2,5x5,Checkerboard + follow-up,L2,draw_rate,0.000
+Table 2,5x5,Checkerboard + follow-up,L2,mirrored_start_parity,0.900
+Table 2,5x5,Checkerboard + follow-up,L3,board,5x5
+Table 2,5x5,Checkerboard + follow-up,L3,policy,Checkerboard + follow-up
+Table 2,5x5,Checkerboard + follow-up,L3,level,L3
+Table 2,5x5,Checkerboard + follow-up,L3,measurement_probability,0.50
+Table 2,5x5,Checkerboard + follow-up,L3,n,80
+Table 2,5x5,Checkerboard + follow-up,L3,p1_wins,42
+Table 2,5x5,Checkerboard + follow-up,L3,p2_wins,38
+Table 2,5x5,Checkerboard + follow-up,L3,draws,0
+Table 2,5x5,Checkerboard + follow-up,L3,starting_player_win_rate,0.550
+Table 2,5x5,Checkerboard + follow-up,L3,win_rate_disparity,0.050
+Table 2,5x5,Checkerboard + follow-up,L3,draw_rate,0.000
+Table 2,5x5,Checkerboard + follow-up,L3,mirrored_start_parity,0.950
+Table 2,5x5,Belief-state,L0,board,5x5
+Table 2,5x5,Belief-state,L0,policy,Belief-state
+Table 2,5x5,Belief-state,L0,level,L0
+Table 2,5x5,Belief-state,L0,measurement_probability,baseline
+Table 2,5x5,Belief-state,L0,n,80
+Table 2,5x5,Belief-state,L0,p1_wins,42
+Table 2,5x5,Belief-state,L0,p2_wins,38
+Table 2,5x5,Belief-state,L0,draws,0
+Table 2,5x5,Belief-state,L0,starting_player_win_rate,0.575
+Table 2,5x5,Belief-state,L0,win_rate_disparity,0.050
+Table 2,5x5,Belief-state,L0,draw_rate,0.000
+Table 2,5x5,Belief-state,L0,mirrored_start_parity,0.950
+Table 2,5x5,Belief-state,L1,board,5x5
+Table 2,5x5,Belief-state,L1,policy,Belief-state
+Table 2,5x5,Belief-state,L1,level,L1
+Table 2,5x5,Belief-state,L1,measurement_probability,0.50
+Table 2,5x5,Belief-state,L1,n,80
+Table 2,5x5,Belief-state,L1,p1_wins,43
+Table 2,5x5,Belief-state,L1,p2_wins,37
+Table 2,5x5,Belief-state,L1,draws,0
+Table 2,5x5,Belief-state,L1,starting_player_win_rate,0.537
+Table 2,5x5,Belief-state,L1,win_rate_disparity,0.075
+Table 2,5x5,Belief-state,L1,draw_rate,0.000
+Table 2,5x5,Belief-state,L1,mirrored_start_parity,0.925
+Table 2,5x5,Belief-state,L2,board,5x5
+Table 2,5x5,Belief-state,L2,policy,Belief-state
+Table 2,5x5,Belief-state,L2,level,L2
+Table 2,5x5,Belief-state,L2,measurement_probability,0.50
+Table 2,5x5,Belief-state,L2,n,80
+Table 2,5x5,Belief-state,L2,p1_wins,42
+Table 2,5x5,Belief-state,L2,p2_wins,38
+Table 2,5x5,Belief-state,L2,draws,0
+Table 2,5x5,Belief-state,L2,starting_player_win_rate,0.600
+Table 2,5x5,Belief-state,L2,win_rate_disparity,0.050
+Table 2,5x5,Belief-state,L2,draw_rate,0.000
+Table 2,5x5,Belief-state,L2,mirrored_start_parity,0.950
+Table 2,5x5,Belief-state,L3,board,5x5
+Table 2,5x5,Belief-state,L3,policy,Belief-state
+Table 2,5x5,Belief-state,L3,level,L3
+Table 2,5x5,Belief-state,L3,measurement_probability,0.50
+Table 2,5x5,Belief-state,L3,n,80
+Table 2,5x5,Belief-state,L3,p1_wins,37
+Table 2,5x5,Belief-state,L3,p2_wins,37
+Table 2,5x5,Belief-state,L3,draws,6
+Table 2,5x5,Belief-state,L3,starting_player_win_rate,0.500
+Table 2,5x5,Belief-state,L3,win_rate_disparity,0.000
+Table 2,5x5,Belief-state,L3,draw_rate,0.075
+Table 2,5x5,Belief-state,L3,mirrored_start_parity,0.950
+Table 2,5x5,Greedy max-probability,L0,board,5x5
+Table 2,5x5,Greedy max-probability,L0,policy,Greedy max-probability
+Table 2,5x5,Greedy max-probability,L0,level,L0
+Table 2,5x5,Greedy max-probability,L0,measurement_probability,baseline
+Table 2,5x5,Greedy max-probability,L0,n,80
+Table 2,5x5,Greedy max-probability,L0,p1_wins,42
+Table 2,5x5,Greedy max-probability,L0,p2_wins,38
+Table 2,5x5,Greedy max-probability,L0,draws,0
+Table 2,5x5,Greedy max-probability,L0,starting_player_win_rate,0.575
+Table 2,5x5,Greedy max-probability,L0,win_rate_disparity,0.050
+Table 2,5x5,Greedy max-probability,L0,draw_rate,0.000
+Table 2,5x5,Greedy max-probability,L0,mirrored_start_parity,0.950
+Table 2,5x5,Greedy max-probability,L1,board,5x5
+Table 2,5x5,Greedy max-probability,L1,policy,Greedy max-probability
+Table 2,5x5,Greedy max-probability,L1,level,L1
+Table 2,5x5,Greedy max-probability,L1,measurement_probability,0.50
+Table 2,5x5,Greedy max-probability,L1,n,80
+Table 2,5x5,Greedy max-probability,L1,p1_wins,40
+Table 2,5x5,Greedy max-probability,L1,p2_wins,40
+Table 2,5x5,Greedy max-probability,L1,draws,0
+Table 2,5x5,Greedy max-probability,L1,starting_player_win_rate,0.600
+Table 2,5x5,Greedy max-probability,L1,win_rate_disparity,0.000
+Table 2,5x5,Greedy max-probability,L1,draw_rate,0.000
+Table 2,5x5,Greedy max-probability,L1,mirrored_start_parity,1.000
+Table 2,5x5,Greedy max-probability,L2,board,5x5
+Table 2,5x5,Greedy max-probability,L2,policy,Greedy max-probability
+Table 2,5x5,Greedy max-probability,L2,level,L2
+Table 2,5x5,Greedy max-probability,L2,measurement_probability,0.50
+Table 2,5x5,Greedy max-probability,L2,n,80
+Table 2,5x5,Greedy max-probability,L2,p1_wins,41
+Table 2,5x5,Greedy max-probability,L2,p2_wins,39
+Table 2,5x5,Greedy max-probability,L2,draws,0
+Table 2,5x5,Greedy max-probability,L2,starting_player_win_rate,0.438
+Table 2,5x5,Greedy max-probability,L2,win_rate_disparity,0.025
+Table 2,5x5,Greedy max-probability,L2,draw_rate,0.000
+Table 2,5x5,Greedy max-probability,L2,mirrored_start_parity,0.975
+Table 2,5x5,Greedy max-probability,L3,board,5x5
+Table 2,5x5,Greedy max-probability,L3,policy,Greedy max-probability
+Table 2,5x5,Greedy max-probability,L3,level,L3
+Table 2,5x5,Greedy max-probability,L3,measurement_probability,0.50
+Table 2,5x5,Greedy max-probability,L3,n,80
+Table 2,5x5,Greedy max-probability,L3,p1_wins,40
+Table 2,5x5,Greedy max-probability,L3,p2_wins,34
+Table 2,5x5,Greedy max-probability,L3,draws,6
+Table 2,5x5,Greedy max-probability,L3,starting_player_win_rate,0.575
+Table 2,5x5,Greedy max-probability,L3,win_rate_disparity,0.075
+Table 2,5x5,Greedy max-probability,L3,draw_rate,0.075
+Table 2,5x5,Greedy max-probability,L3,mirrored_start_parity,0.950
+Table 2,10x10,Random,L0,board,10x10
+Table 2,10x10,Random,L0,policy,Random
+Table 2,10x10,Random,L0,level,L0
+Table 2,10x10,Random,L0,measurement_probability,baseline
+Table 2,10x10,Random,L0,n,80
+Table 2,10x10,Random,L0,p1_wins,44
+Table 2,10x10,Random,L0,p2_wins,36
+Table 2,10x10,Random,L0,draws,0
+Table 2,10x10,Random,L0,starting_player_win_rate,0.475
+Table 2,10x10,Random,L0,win_rate_disparity,0.100
+Table 2,10x10,Random,L0,draw_rate,0.000
+Table 2,10x10,Random,L0,mirrored_start_parity,0.900
+Table 2,10x10,Random,L1,board,10x10
+Table 2,10x10,Random,L1,policy,Random
+Table 2,10x10,Random,L1,level,L1
+Table 2,10x10,Random,L1,measurement_probability,0.50
+Table 2,10x10,Random,L1,n,80
+Table 2,10x10,Random,L1,p1_wins,43
+Table 2,10x10,Random,L1,p2_wins,37
+Table 2,10x10,Random,L1,draws,0
+Table 2,10x10,Random,L1,starting_player_win_rate,0.562
+Table 2,10x10,Random,L1,win_rate_disparity,0.075
+Table 2,10x10,Random,L1,draw_rate,0.000
+Table 2,10x10,Random,L1,mirrored_start_parity,0.925
+Table 2,10x10,Random,L2,board,10x10
+Table 2,10x10,Random,L2,policy,Random
+Table 2,10x10,Random,L2,level,L2
+Table 2,10x10,Random,L2,measurement_probability,0.50
+Table 2,10x10,Random,L2,n,80
+Table 2,10x10,Random,L2,p1_wins,43
+Table 2,10x10,Random,L2,p2_wins,37
+Table 2,10x10,Random,L2,draws,0
+Table 2,10x10,Random,L2,starting_player_win_rate,0.463
+Table 2,10x10,Random,L2,win_rate_disparity,0.075
+Table 2,10x10,Random,L2,draw_rate,0.000
+Table 2,10x10,Random,L2,mirrored_start_parity,0.925
+Table 2,10x10,Random,L3,board,10x10
+Table 2,10x10,Random,L3,policy,Random
+Table 2,10x10,Random,L3,level,L3
+Table 2,10x10,Random,L3,measurement_probability,0.50
+Table 2,10x10,Random,L3,n,80
+Table 2,10x10,Random,L3,p1_wins,38
+Table 2,10x10,Random,L3,p2_wins,40
+Table 2,10x10,Random,L3,draws,2
+Table 2,10x10,Random,L3,starting_player_win_rate,0.512
+Table 2,10x10,Random,L3,win_rate_disparity,0.025
+Table 2,10x10,Random,L3,draw_rate,0.025
+Table 2,10x10,Random,L3,mirrored_start_parity,0.975
+Table 2,10x10,Checkerboard + follow-up,L0,board,10x10
+Table 2,10x10,Checkerboard + follow-up,L0,policy,Checkerboard + follow-up
+Table 2,10x10,Checkerboard + follow-up,L0,level,L0
+Table 2,10x10,Checkerboard + follow-up,L0,measurement_probability,baseline
+Table 2,10x10,Checkerboard + follow-up,L0,n,80
+Table 2,10x10,Checkerboard + follow-up,L0,p1_wins,52
+Table 2,10x10,Checkerboard + follow-up,L0,p2_wins,28
+Table 2,10x10,Checkerboard + follow-up,L0,draws,0
+Table 2,10x10,Checkerboard + follow-up,L0,starting_player_win_rate,0.500
+Table 2,10x10,Checkerboard + follow-up,L0,win_rate_disparity,0.300
+Table 2,10x10,Checkerboard + follow-up,L0,draw_rate,0.000
+Table 2,10x10,Checkerboard + follow-up,L0,mirrored_start_parity,0.700
+Table 2,10x10,Checkerboard + follow-up,L1,board,10x10
+Table 2,10x10,Checkerboard + follow-up,L1,policy,Checkerboard + follow-up
+Table 2,10x10,Checkerboard + follow-up,L1,level,L1
+Table 2,10x10,Checkerboard + follow-up,L1,measurement_probability,0.50
+Table 2,10x10,Checkerboard + follow-up,L1,n,80
+Table 2,10x10,Checkerboard + follow-up,L1,p1_wins,49
+Table 2,10x10,Checkerboard + follow-up,L1,p2_wins,31
+Table 2,10x10,Checkerboard + follow-up,L1,draws,0
+Table 2,10x10,Checkerboard + follow-up,L1,starting_player_win_rate,0.487
+Table 2,10x10,Checkerboard + follow-up,L1,win_rate_disparity,0.225
+Table 2,10x10,Checkerboard + follow-up,L1,draw_rate,0.000
+Table 2,10x10,Checkerboard + follow-up,L1,mirrored_start_parity,0.775
+Table 2,10x10,Checkerboard + follow-up,L2,board,10x10
+Table 2,10x10,Checkerboard + follow-up,L2,policy,Checkerboard + follow-up
+Table 2,10x10,Checkerboard + follow-up,L2,level,L2
+Table 2,10x10,Checkerboard + follow-up,L2,measurement_probability,0.50
+Table 2,10x10,Checkerboard + follow-up,L2,n,80
+Table 2,10x10,Checkerboard + follow-up,L2,p1_wins,47
+Table 2,10x10,Checkerboard + follow-up,L2,p2_wins,33
+Table 2,10x10,Checkerboard + follow-up,L2,draws,0
+Table 2,10x10,Checkerboard + follow-up,L2,starting_player_win_rate,0.588
+Table 2,10x10,Checkerboard + follow-up,L2,win_rate_disparity,0.175
+Table 2,10x10,Checkerboard + follow-up,L2,draw_rate,0.000
+Table 2,10x10,Checkerboard + follow-up,L2,mirrored_start_parity,0.825
+Table 2,10x10,Checkerboard + follow-up,L3,board,10x10
+Table 2,10x10,Checkerboard + follow-up,L3,policy,Checkerboard + follow-up
+Table 2,10x10,Checkerboard + follow-up,L3,level,L3
+Table 2,10x10,Checkerboard + follow-up,L3,measurement_probability,0.50
+Table 2,10x10,Checkerboard + follow-up,L3,n,80
+Table 2,10x10,Checkerboard + follow-up,L3,p1_wins,42
+Table 2,10x10,Checkerboard + follow-up,L3,p2_wins,38
+Table 2,10x10,Checkerboard + follow-up,L3,draws,0
+Table 2,10x10,Checkerboard + follow-up,L3,starting_player_win_rate,0.475
+Table 2,10x10,Checkerboard + follow-up,L3,win_rate_disparity,0.050
+Table 2,10x10,Checkerboard + follow-up,L3,draw_rate,0.000
+Table 2,10x10,Checkerboard + follow-up,L3,mirrored_start_parity,0.950
+Table 2,10x10,Belief-state,L0,board,10x10
+Table 2,10x10,Belief-state,L0,policy,Belief-state
+Table 2,10x10,Belief-state,L0,level,L0
+Table 2,10x10,Belief-state,L0,measurement_probability,baseline
+Table 2,10x10,Belief-state,L0,n,80
+Table 2,10x10,Belief-state,L0,p1_wins,53
+Table 2,10x10,Belief-state,L0,p2_wins,27
+Table 2,10x10,Belief-state,L0,draws,0
+Table 2,10x10,Belief-state,L0,starting_player_win_rate,0.512
+Table 2,10x10,Belief-state,L0,win_rate_disparity,0.325
+Table 2,10x10,Belief-state,L0,draw_rate,0.000
+Table 2,10x10,Belief-state,L0,mirrored_start_parity,0.675
+Table 2,10x10,Belief-state,L1,board,10x10
+Table 2,10x10,Belief-state,L1,policy,Belief-state
+Table 2,10x10,Belief-state,L1,level,L1
+Table 2,10x10,Belief-state,L1,measurement_probability,0.50
+Table 2,10x10,Belief-state,L1,n,80
+Table 2,10x10,Belief-state,L1,p1_wins,49
+Table 2,10x10,Belief-state,L1,p2_wins,31
+Table 2,10x10,Belief-state,L1,draws,0
+Table 2,10x10,Belief-state,L1,starting_player_win_rate,0.512
+Table 2,10x10,Belief-state,L1,win_rate_disparity,0.225
+Table 2,10x10,Belief-state,L1,draw_rate,0.000
+Table 2,10x10,Belief-state,L1,mirrored_start_parity,0.775
+Table 2,10x10,Belief-state,L2,board,10x10
+Table 2,10x10,Belief-state,L2,policy,Belief-state
+Table 2,10x10,Belief-state,L2,level,L2
+Table 2,10x10,Belief-state,L2,measurement_probability,0.50
+Table 2,10x10,Belief-state,L2,n,80
+Table 2,10x10,Belief-state,L2,p1_wins,45
+Table 2,10x10,Belief-state,L2,p2_wins,35
+Table 2,10x10,Belief-state,L2,draws,0
+Table 2,10x10,Belief-state,L2,starting_player_win_rate,0.512
+Table 2,10x10,Belief-state,L2,win_rate_disparity,0.125
+Table 2,10x10,Belief-state,L2,draw_rate,0.000
+Table 2,10x10,Belief-state,L2,mirrored_start_parity,0.875
+Table 2,10x10,Belief-state,L3,board,10x10
+Table 2,10x10,Belief-state,L3,policy,Belief-state
+Table 2,10x10,Belief-state,L3,level,L3
+Table 2,10x10,Belief-state,L3,measurement_probability,0.50
+Table 2,10x10,Belief-state,L3,n,80
+Table 2,10x10,Belief-state,L3,p1_wins,43
+Table 2,10x10,Belief-state,L3,p2_wins,33
+Table 2,10x10,Belief-state,L3,draws,4
+Table 2,10x10,Belief-state,L3,starting_player_win_rate,0.463
+Table 2,10x10,Belief-state,L3,win_rate_disparity,0.125
+Table 2,10x10,Belief-state,L3,draw_rate,0.050
+Table 2,10x10,Belief-state,L3,mirrored_start_parity,0.875
+Table 2,10x10,Greedy max-probability,L0,board,10x10
+Table 2,10x10,Greedy max-probability,L0,policy,Greedy max-probability
+Table 2,10x10,Greedy max-probability,L0,level,L0
+Table 2,10x10,Greedy max-probability,L0,measurement_probability,baseline
+Table 2,10x10,Greedy max-probability,L0,n,80
+Table 2,10x10,Greedy max-probability,L0,p1_wins,53
+Table 2,10x10,Greedy max-probability,L0,p2_wins,27
+Table 2,10x10,Greedy max-probability,L0,draws,0
+Table 2,10x10,Greedy max-probability,L0,starting_player_win_rate,0.512
+Table 2,10x10,Greedy max-probability,L0,win_rate_disparity,0.325
+Table 2,10x10,Greedy max-probability,L0,draw_rate,0.000
+Table 2,10x10,Greedy max-probability,L0,mirrored_start_parity,0.675
+Table 2,10x10,Greedy max-probability,L1,board,10x10
+Table 2,10x10,Greedy max-probability,L1,policy,Greedy max-probability
+Table 2,10x10,Greedy max-probability,L1,level,L1
+Table 2,10x10,Greedy max-probability,L1,measurement_probability,0.50
+Table 2,10x10,Greedy max-probability,L1,n,80
+Table 2,10x10,Greedy max-probability,L1,p1_wins,57
+Table 2,10x10,Greedy max-probability,L1,p2_wins,23
+Table 2,10x10,Greedy max-probability,L1,draws,0
+Table 2,10x10,Greedy max-probability,L1,starting_player_win_rate,0.537
+Table 2,10x10,Greedy max-probability,L1,win_rate_disparity,0.425
+Table 2,10x10,Greedy max-probability,L1,draw_rate,0.000
+Table 2,10x10,Greedy max-probability,L1,mirrored_start_parity,0.575
+Table 2,10x10,Greedy max-probability,L2,board,10x10
+Table 2,10x10,Greedy max-probability,L2,policy,Greedy max-probability
+Table 2,10x10,Greedy max-probability,L2,level,L2
+Table 2,10x10,Greedy max-probability,L2,measurement_probability,0.50
+Table 2,10x10,Greedy max-probability,L2,n,80
+Table 2,10x10,Greedy max-probability,L2,p1_wins,58
+Table 2,10x10,Greedy max-probability,L2,p2_wins,22
+Table 2,10x10,Greedy max-probability,L2,draws,0
+Table 2,10x10,Greedy max-probability,L2,starting_player_win_rate,0.500
+Table 2,10x10,Greedy max-probability,L2,win_rate_disparity,0.450
+Table 2,10x10,Greedy max-probability,L2,draw_rate,0.000
+Table 2,10x10,Greedy max-probability,L2,mirrored_start_parity,0.550
+Table 2,10x10,Greedy max-probability,L3,board,10x10
+Table 2,10x10,Greedy max-probability,L3,policy,Greedy max-probability
+Table 2,10x10,Greedy max-probability,L3,level,L3
+Table 2,10x10,Greedy max-probability,L3,measurement_probability,0.50
+Table 2,10x10,Greedy max-probability,L3,n,80
+Table 2,10x10,Greedy max-probability,L3,p1_wins,40
+Table 2,10x10,Greedy max-probability,L3,p2_wins,38
+Table 2,10x10,Greedy max-probability,L3,draws,2
+Table 2,10x10,Greedy max-probability,L3,starting_player_win_rate,0.512
+Table 2,10x10,Greedy max-probability,L3,win_rate_disparity,0.025
+Table 2,10x10,Greedy max-probability,L3,draw_rate,0.025
+Table 2,10x10,Greedy max-probability,L3,mirrored_start_parity,0.975
+Table 3,5x5,Random,L1,board,5x5
+Table 3,5x5,Random,L1,policy,Random
+Table 3,5x5,Random,L1,level,L1
+Table 3,5x5,Random,L1,L0_baseline_mean_terminal_turns,22.43
+Table 3,5x5,Random,L1,p_0.25_mean_terminal_turns,46.89
+Table 3,5x5,Random,L1,p_0.50_mean_terminal_turns,31.62
+Table 3,5x5,Random,L1,p_0.75_mean_terminal_turns,25.48
+Table 3,5x5,Random,L2,board,5x5
+Table 3,5x5,Random,L2,policy,Random
+Table 3,5x5,Random,L2,level,L2
+Table 3,5x5,Random,L2,L0_baseline_mean_terminal_turns,22.43
+Table 3,5x5,Random,L2,p_0.25_mean_terminal_turns,45.73
+Table 3,5x5,Random,L2,p_0.50_mean_terminal_turns,31.14
+Table 3,5x5,Random,L2,p_0.75_mean_terminal_turns,25.81
+Table 3,5x5,Random,L3,board,5x5
+Table 3,5x5,Random,L3,policy,Random
+Table 3,5x5,Random,L3,level,L3
+Table 3,5x5,Random,L3,L0_baseline_mean_terminal_turns,22.43
+Table 3,5x5,Random,L3,p_0.25_mean_terminal_turns,40.24
+Table 3,5x5,Random,L3,p_0.50_mean_terminal_turns,28.88
+Table 3,5x5,Random,L3,p_0.75_mean_terminal_turns,23.11
+Table 3,5x5,Checkerboard + follow-up,L1,board,5x5
+Table 3,5x5,Checkerboard + follow-up,L1,policy,Checkerboard + follow-up
+Table 3,5x5,Checkerboard + follow-up,L1,level,L1
+Table 3,5x5,Checkerboard + follow-up,L1,L0_baseline_mean_terminal_turns,17.65
+Table 3,5x5,Checkerboard + follow-up,L1,p_0.25_mean_terminal_turns,40.77
+Table 3,5x5,Checkerboard + follow-up,L1,p_0.50_mean_terminal_turns,25.29
+Table 3,5x5,Checkerboard + follow-up,L1,p_0.75_mean_terminal_turns,20.31
+Table 3,5x5,Checkerboard + follow-up,L2,board,5x5
+Table 3,5x5,Checkerboard + follow-up,L2,policy,Checkerboard + follow-up
+Table 3,5x5,Checkerboard + follow-up,L2,level,L2
+Table 3,5x5,Checkerboard + follow-up,L2,L0_baseline_mean_terminal_turns,17.65
+Table 3,5x5,Checkerboard + follow-up,L2,p_0.25_mean_terminal_turns,39.83
+Table 3,5x5,Checkerboard + follow-up,L2,p_0.50_mean_terminal_turns,25.38
+Table 3,5x5,Checkerboard + follow-up,L2,p_0.75_mean_terminal_turns,20.64
+Table 3,5x5,Checkerboard + follow-up,L3,board,5x5
+Table 3,5x5,Checkerboard + follow-up,L3,policy,Checkerboard + follow-up
+Table 3,5x5,Checkerboard + follow-up,L3,level,L3
+Table 3,5x5,Checkerboard + follow-up,L3,L0_baseline_mean_terminal_turns,17.65
+Table 3,5x5,Checkerboard + follow-up,L3,p_0.25_mean_terminal_turns,37.15
+Table 3,5x5,Checkerboard + follow-up,L3,p_0.50_mean_terminal_turns,22.43
+Table 3,5x5,Checkerboard + follow-up,L3,p_0.75_mean_terminal_turns,18.88
+Table 3,5x5,Belief-state,L1,board,5x5
+Table 3,5x5,Belief-state,L1,policy,Belief-state
+Table 3,5x5,Belief-state,L1,level,L1
+Table 3,5x5,Belief-state,L1,L0_baseline_mean_terminal_turns,16.55
+Table 3,5x5,Belief-state,L1,p_0.25_mean_terminal_turns,38.21
+Table 3,5x5,Belief-state,L1,p_0.50_mean_terminal_turns,23.94
+Table 3,5x5,Belief-state,L1,p_0.75_mean_terminal_turns,19.14
+Table 3,5x5,Belief-state,L2,board,5x5
+Table 3,5x5,Belief-state,L2,policy,Belief-state
+Table 3,5x5,Belief-state,L2,level,L2
+Table 3,5x5,Belief-state,L2,L0_baseline_mean_terminal_turns,16.55
+Table 3,5x5,Belief-state,L2,p_0.25_mean_terminal_turns,39.62
+Table 3,5x5,Belief-state,L2,p_0.50_mean_terminal_turns,23.50
+Table 3,5x5,Belief-state,L2,p_0.75_mean_terminal_turns,18.77
+Table 3,5x5,Belief-state,L3,board,5x5
+Table 3,5x5,Belief-state,L3,policy,Belief-state
+Table 3,5x5,Belief-state,L3,level,L3
+Table 3,5x5,Belief-state,L3,L0_baseline_mean_terminal_turns,16.55
+Table 3,5x5,Belief-state,L3,p_0.25_mean_terminal_turns,33.59
+Table 3,5x5,Belief-state,L3,p_0.50_mean_terminal_turns,20.79
+Table 3,5x5,Belief-state,L3,p_0.75_mean_terminal_turns,16.44
+Table 3,5x5,Greedy max-probability,L1,board,5x5
+Table 3,5x5,Greedy max-probability,L1,policy,Greedy max-probability
+Table 3,5x5,Greedy max-probability,L1,level,L1
+Table 3,5x5,Greedy max-probability,L1,L0_baseline_mean_terminal_turns,16.55
+Table 3,5x5,Greedy max-probability,L1,p_0.25_mean_terminal_turns,38.99
+Table 3,5x5,Greedy max-probability,L1,p_0.50_mean_terminal_turns,24.05
+Table 3,5x5,Greedy max-probability,L1,p_0.75_mean_terminal_turns,18.88
+Table 3,5x5,Greedy max-probability,L2,board,5x5
+Table 3,5x5,Greedy max-probability,L2,policy,Greedy max-probability
+Table 3,5x5,Greedy max-probability,L2,level,L2
+Table 3,5x5,Greedy max-probability,L2,L0_baseline_mean_terminal_turns,16.55
+Table 3,5x5,Greedy max-probability,L2,p_0.25_mean_terminal_turns,39.33
+Table 3,5x5,Greedy max-probability,L2,p_0.50_mean_terminal_turns,23.65
+Table 3,5x5,Greedy max-probability,L2,p_0.75_mean_terminal_turns,18.59
+Table 3,5x5,Greedy max-probability,L3,board,5x5
+Table 3,5x5,Greedy max-probability,L3,policy,Greedy max-probability
+Table 3,5x5,Greedy max-probability,L3,level,L3
+Table 3,5x5,Greedy max-probability,L3,L0_baseline_mean_terminal_turns,16.55
+Table 3,5x5,Greedy max-probability,L3,p_0.25_mean_terminal_turns,33.59
+Table 3,5x5,Greedy max-probability,L3,p_0.50_mean_terminal_turns,21.80
+Table 3,5x5,Greedy max-probability,L3,p_0.75_mean_terminal_turns,16.98
+Table 3,10x10,Random,L1,board,10x10
+Table 3,10x10,Random,L1,policy,Random
+Table 3,10x10,Random,L1,level,L1
+Table 3,10x10,Random,L1,L0_baseline_mean_terminal_turns,88.10
+Table 3,10x10,Random,L1,p_0.25_mean_terminal_turns,121.36
+Table 3,10x10,Random,L1,p_0.50_mean_terminal_turns,104.06
+Table 3,10x10,Random,L1,p_0.75_mean_terminal_turns,95.00
+Table 3,10x10,Random,L2,board,10x10
+Table 3,10x10,Random,L2,policy,Random
+Table 3,10x10,Random,L2,level,L2
+Table 3,10x10,Random,L2,L0_baseline_mean_terminal_turns,88.10
+Table 3,10x10,Random,L2,p_0.25_mean_terminal_turns,121.28
+Table 3,10x10,Random,L2,p_0.50_mean_terminal_turns,104.30
+Table 3,10x10,Random,L2,p_0.75_mean_terminal_turns,93.85
+Table 3,10x10,Random,L3,board,10x10
+Table 3,10x10,Random,L3,policy,Random
+Table 3,10x10,Random,L3,level,L3
+Table 3,10x10,Random,L3,L0_baseline_mean_terminal_turns,88.10
+Table 3,10x10,Random,L3,p_0.25_mean_terminal_turns,115.06
+Table 3,10x10,Random,L3,p_0.50_mean_terminal_turns,100.55
+Table 3,10x10,Random,L3,p_0.75_mean_terminal_turns,88.12
+Table 3,10x10,Checkerboard + follow-up,L1,board,10x10
+Table 3,10x10,Checkerboard + follow-up,L1,policy,Checkerboard + follow-up
+Table 3,10x10,Checkerboard + follow-up,L1,level,L1
+Table 3,10x10,Checkerboard + follow-up,L1,L0_baseline_mean_terminal_turns,41.48
+Table 3,10x10,Checkerboard + follow-up,L1,p_0.25_mean_terminal_turns,66.11
+Table 3,10x10,Checkerboard + follow-up,L1,p_0.50_mean_terminal_turns,50.25
+Table 3,10x10,Checkerboard + follow-up,L1,p_0.75_mean_terminal_turns,44.21
+Table 3,10x10,Checkerboard + follow-up,L2,board,10x10
+Table 3,10x10,Checkerboard + follow-up,L2,policy,Checkerboard + follow-up
+Table 3,10x10,Checkerboard + follow-up,L2,level,L2
+Table 3,10x10,Checkerboard + follow-up,L2,L0_baseline_mean_terminal_turns,41.48
+Table 3,10x10,Checkerboard + follow-up,L2,p_0.25_mean_terminal_turns,68.14
+Table 3,10x10,Checkerboard + follow-up,L2,p_0.50_mean_terminal_turns,54.52
+Table 3,10x10,Checkerboard + follow-up,L2,p_0.75_mean_terminal_turns,47.23
+Table 3,10x10,Checkerboard + follow-up,L3,board,10x10
+Table 3,10x10,Checkerboard + follow-up,L3,policy,Checkerboard + follow-up
+Table 3,10x10,Checkerboard + follow-up,L3,level,L3
+Table 3,10x10,Checkerboard + follow-up,L3,L0_baseline_mean_terminal_turns,41.48
+Table 3,10x10,Checkerboard + follow-up,L3,p_0.25_mean_terminal_turns,63.81
+Table 3,10x10,Checkerboard + follow-up,L3,p_0.50_mean_terminal_turns,51.58
+Table 3,10x10,Checkerboard + follow-up,L3,p_0.75_mean_terminal_turns,46.29
+Table 3,10x10,Belief-state,L1,board,10x10
+Table 3,10x10,Belief-state,L1,policy,Belief-state
+Table 3,10x10,Belief-state,L1,level,L1
+Table 3,10x10,Belief-state,L1,L0_baseline_mean_terminal_turns,40.80
+Table 3,10x10,Belief-state,L1,p_0.25_mean_terminal_turns,66.08
+Table 3,10x10,Belief-state,L1,p_0.50_mean_terminal_turns,49.49
+Table 3,10x10,Belief-state,L1,p_0.75_mean_terminal_turns,43.74
+Table 3,10x10,Belief-state,L2,board,10x10
+Table 3,10x10,Belief-state,L2,policy,Belief-state
+Table 3,10x10,Belief-state,L2,level,L2
+Table 3,10x10,Belief-state,L2,L0_baseline_mean_terminal_turns,40.80
+Table 3,10x10,Belief-state,L2,p_0.25_mean_terminal_turns,65.45
+Table 3,10x10,Belief-state,L2,p_0.50_mean_terminal_turns,47.77
+Table 3,10x10,Belief-state,L2,p_0.75_mean_terminal_turns,42.12
+Table 3,10x10,Belief-state,L3,board,10x10
+Table 3,10x10,Belief-state,L3,policy,Belief-state
+Table 3,10x10,Belief-state,L3,level,L3
+Table 3,10x10,Belief-state,L3,L0_baseline_mean_terminal_turns,40.80
+Table 3,10x10,Belief-state,L3,p_0.25_mean_terminal_turns,60.94
+Table 3,10x10,Belief-state,L3,p_0.50_mean_terminal_turns,46.46
+Table 3,10x10,Belief-state,L3,p_0.75_mean_terminal_turns,40.88
+Table 3,10x10,Greedy max-probability,L1,board,10x10
+Table 3,10x10,Greedy max-probability,L1,policy,Greedy max-probability
+Table 3,10x10,Greedy max-probability,L1,level,L1
+Table 3,10x10,Greedy max-probability,L1,L0_baseline_mean_terminal_turns,40.80
+Table 3,10x10,Greedy max-probability,L1,p_0.25_mean_terminal_turns,64.16
+Table 3,10x10,Greedy max-probability,L1,p_0.50_mean_terminal_turns,49.09
+Table 3,10x10,Greedy max-probability,L1,p_0.75_mean_terminal_turns,43.64
+Table 3,10x10,Greedy max-probability,L2,board,10x10
+Table 3,10x10,Greedy max-probability,L2,policy,Greedy max-probability
+Table 3,10x10,Greedy max-probability,L2,level,L2
+Table 3,10x10,Greedy max-probability,L2,L0_baseline_mean_terminal_turns,40.80
+Table 3,10x10,Greedy max-probability,L2,p_0.25_mean_terminal_turns,66.88
+Table 3,10x10,Greedy max-probability,L2,p_0.50_mean_terminal_turns,51.00
+Table 3,10x10,Greedy max-probability,L2,p_0.75_mean_terminal_turns,43.54
+Table 3,10x10,Greedy max-probability,L3,board,10x10
+Table 3,10x10,Greedy max-probability,L3,policy,Greedy max-probability
+Table 3,10x10,Greedy max-probability,L3,level,L3
+Table 3,10x10,Greedy max-probability,L3,L0_baseline_mean_terminal_turns,40.80
+Table 3,10x10,Greedy max-probability,L3,p_0.25_mean_terminal_turns,58.88
+Table 3,10x10,Greedy max-probability,L3,p_0.50_mean_terminal_turns,43.77
+Table 3,10x10,Greedy max-probability,L3,p_0.75_mean_terminal_turns,40.59
+Table 4,5x5,Random,,board,5x5
+Table 4,5x5,Random,,policy,Random
+Table 4,5x5,Random,,n,80
+Table 4,5x5,Random,,direct_target_hits,1053
+Table 4,5x5,Random,,direct_hit_rate,23.0%
+Table 4,5x5,Random,,correlated_damage_events,240
+Table 4,5x5,Random,,correlated_damage_rate,5.2%
+Table 4,5x5,Random,,sunk_ship_events,361
+Table 4,5x5,Random,,terminal_correlated_count,58
+Table 4,5x5,Random,,L3_delta_vs_L0_turns,6.45
+Table 4,5x5,Checkerboard + follow-up,,board,5x5
+Table 4,5x5,Checkerboard + follow-up,,policy,Checkerboard + follow-up
+Table 4,5x5,Checkerboard + follow-up,,n,80
+Table 4,5x5,Checkerboard + follow-up,,direct_target_hits,1067
+Table 4,5x5,Checkerboard + follow-up,,direct_hit_rate,30.1%
+Table 4,5x5,Checkerboard + follow-up,,correlated_damage_events,240
+Table 4,5x5,Checkerboard + follow-up,,correlated_damage_rate,6.8%
+Table 4,5x5,Checkerboard + follow-up,,sunk_ship_events,381
+Table 4,5x5,Checkerboard + follow-up,,terminal_correlated_count,31
+Table 4,5x5,Checkerboard + follow-up,,L3_delta_vs_L0_turns,4.78
+Table 4,5x5,Belief-state,,board,5x5
+Table 4,5x5,Belief-state,,policy,Belief-state
+Table 4,5x5,Belief-state,,n,80
+Table 4,5x5,Belief-state,,direct_target_hits,1101
+Table 4,5x5,Belief-state,,direct_hit_rate,33.5%
+Table 4,5x5,Belief-state,,correlated_damage_events,240
+Table 4,5x5,Belief-state,,correlated_damage_rate,7.3%
+Table 4,5x5,Belief-state,,sunk_ship_events,393
+Table 4,5x5,Belief-state,,terminal_correlated_count,68
+Table 4,5x5,Belief-state,,L3_delta_vs_L0_turns,4.24
+Table 4,5x5,Greedy max-probability,,board,5x5
+Table 4,5x5,Greedy max-probability,,policy,Greedy max-probability
+Table 4,5x5,Greedy max-probability,,n,80
+Table 4,5x5,Greedy max-probability,,direct_target_hits,1090
+Table 4,5x5,Greedy max-probability,,direct_hit_rate,31.7%
+Table 4,5x5,Greedy max-probability,,correlated_damage_events,240
+Table 4,5x5,Greedy max-probability,,correlated_damage_rate,7.0%
+Table 4,5x5,Greedy max-probability,,sunk_ship_events,386
+Table 4,5x5,Greedy max-probability,,terminal_correlated_count,64
+Table 4,5x5,Greedy max-probability,,L3_delta_vs_L0_turns,5.25
+Table 4,10x10,Random,,board,10x10
+Table 4,10x10,Random,,policy,Random
+Table 4,10x10,Random,,n,80
+Table 4,10x10,Random,,direct_target_hits,1076
+Table 4,10x10,Random,,direct_hit_rate,6.7%
+Table 4,10x10,Random,,correlated_damage_events,240
+Table 4,10x10,Random,,correlated_damage_rate,1.5%
+Table 4,10x10,Random,,sunk_ship_events,369
+Table 4,10x10,Random,,terminal_correlated_count,58
+Table 4,10x10,Random,,L3_delta_vs_L0_turns,12.45
+Table 4,10x10,Checkerboard + follow-up,,board,10x10
+Table 4,10x10,Checkerboard + follow-up,,policy,Checkerboard + follow-up
+Table 4,10x10,Checkerboard + follow-up,,n,80
+Table 4,10x10,Checkerboard + follow-up,,direct_target_hits,1047
+Table 4,10x10,Checkerboard + follow-up,,direct_hit_rate,12.7%
+Table 4,10x10,Checkerboard + follow-up,,correlated_damage_events,240
+Table 4,10x10,Checkerboard + follow-up,,correlated_damage_rate,2.9%
+Table 4,10x10,Checkerboard + follow-up,,sunk_ship_events,382
+Table 4,10x10,Checkerboard + follow-up,,terminal_correlated_count,36
+Table 4,10x10,Checkerboard + follow-up,,L3_delta_vs_L0_turns,10.10
+Table 4,10x10,Belief-state,,board,10x10
+Table 4,10x10,Belief-state,,policy,Belief-state
+Table 4,10x10,Belief-state,,n,80
+Table 4,10x10,Belief-state,,direct_target_hits,1080
+Table 4,10x10,Belief-state,,direct_hit_rate,14.6%
+Table 4,10x10,Belief-state,,correlated_damage_events,240
+Table 4,10x10,Belief-state,,correlated_damage_rate,3.2%
+Table 4,10x10,Belief-state,,sunk_ship_events,388
+Table 4,10x10,Belief-state,,terminal_correlated_count,69
+Table 4,10x10,Belief-state,,L3_delta_vs_L0_turns,5.66
+Table 4,10x10,Greedy max-probability,,board,10x10
+Table 4,10x10,Greedy max-probability,,policy,Greedy max-probability
+Table 4,10x10,Greedy max-probability,,n,80
+Table 4,10x10,Greedy max-probability,,direct_target_hits,1067
+Table 4,10x10,Greedy max-probability,,direct_hit_rate,15.3%
+Table 4,10x10,Greedy max-probability,,correlated_damage_events,240
+Table 4,10x10,Greedy max-probability,,correlated_damage_rate,3.4%
+Table 4,10x10,Greedy max-probability,,sunk_ship_events,379
+Table 4,10x10,Greedy max-probability,,terminal_correlated_count,61
+Table 4,10x10,Greedy max-probability,,L3_delta_vs_L0_turns,2.98

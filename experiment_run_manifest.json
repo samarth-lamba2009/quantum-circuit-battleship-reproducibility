@@ -1,0 +1,86 @@
+{
+  "command_used": "PYTHONPATH=backend python -m app.experiments.runner --trials 40 --seed 42 --output-dir backend/experiment_outputs/final_traceable_manuscript_run_20260703_191713",
+  "git_commit": "58491fe7046b647304cdffbeff29713778a66bb9",
+  "timestamp": "2026-07-03T13:33:03.228954+00:00",
+  "board_sizes": [
+    5,
+    10
+  ],
+  "policies": [
+    "random",
+    "checkerboard",
+    "belief",
+    "greedy"
+  ],
+  "levels": [
+    "L0",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "start_orders": [
+    "P1",
+    "P2"
+  ],
+  "main_measurement_probability": 0.5,
+  "sensitivity_measurement_probabilities": [
+    0.25,
+    0.75
+  ],
+  "seeds": {
+    "layout_seed": 42,
+    "game_seed": 42
+  },
+  "qiskit_available": true,
+  "executor_used": "qiskit_statevector",
+  "number_of_configurations": 160,
+  "number_of_completed_games": 6400,
+  "number_of_failed_games": 0,
+  "all_trials_two_player": true,
+  "runs_per_configuration": 40,
+  "confirmation_40_runs_per_configuration_completed": true,
+  "paired_layout_packet_reused_across_levels": true,
+  "duplicate_branch_pairs_after_fix": {
+    "5x5": 0,
+    "10x10": 0
+  },
+  "l0_probability_values": [
+    "baseline"
+  ],
+  "verification": {
+    "completed_configurations": 160,
+    "expected_configurations": 160,
+    "completed_games": 6400,
+    "expected_games": 6400,
+    "bad_configuration_counts": {},
+    "all_configurations_have_40_runs": true,
+    "l0_probability_values": [
+      "baseline"
+    ],
+    "all_two_player": true
+  },
+  "output_files": {
+    "trial_logs_main": "data/final_traceable_manuscript_run_20260703_191713/trial_logs_main_p050.csv",
+    "trial_logs_sensitivity": "data/final_traceable_manuscript_run_20260703_191713/trial_logs_sensitivity_p025_p075.csv",
+    "summary_main": "data/final_traceable_manuscript_run_20260703_191713/summary_main_p050.csv",
+    "summary_sensitivity": "data/final_traceable_manuscript_run_20260703_191713/summary_sensitivity.csv",
+    "fairness_summary": "data/final_traceable_manuscript_run_20260703_191713/fairness_summary.csv",
+    "l3_decomposition_summary": "data/final_traceable_manuscript_run_20260703_191713/l3_decomposition_summary.csv",
+    "belief_policy_validation": "data/final_traceable_manuscript_run_20260703_191713/belief_policy_validation.json",
+    "manifest": "data/final_traceable_manuscript_run_20260703_191713/experiment_run_manifest.json"
+  },
+  "visualized_trial_ids": [
+    "0001"
+  ],
+  "layout_visualization_files": [
+    "data/final_traceable_manuscript_run_20260703_191713/layout_visuals/paired_layout_visual_5x5_trial_0001.png",
+    "data/final_traceable_manuscript_run_20260703_191713/layout_visuals/paired_layout_comparison_5x5.png",
+    "data/final_traceable_manuscript_run_20260703_191713/layout_visuals/l2_branch_resolution_example_5x5_trial_0001.png",
+    "data/final_traceable_manuscript_run_20260703_191713/layout_visuals/l3_link_example_5x5_trial_0001.png",
+    "data/final_traceable_manuscript_run_20260703_191713/layout_visuals/paired_layout_visual_10x10_trial_0001.png",
+    "data/final_traceable_manuscript_run_20260703_191713/layout_visuals/paired_layout_comparison_10x10.png",
+    "data/final_traceable_manuscript_run_20260703_191713/layout_visuals/l2_branch_resolution_example_10x10_trial_0001.png",
+    "data/final_traceable_manuscript_run_20260703_191713/layout_visuals/l3_link_example_10x10_trial_0001.png"
+  ],
+  "output_directory": "backend/experiment_outputs/final_traceable_manuscript_run_20260703_191713"
+}

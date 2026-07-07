@@ -1,0 +1,6725 @@
+{
+  "board_size": 5,
+  "trials": [
+    {
+      "trial_id": "0001",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0001",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D1",
+            "E1"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B2",
+            "C2",
+            "D2",
+            "E2"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B4",
+            "C4",
+            "D4",
+            "E4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D1",
+              "E1"
+            ],
+            [
+              "A4",
+              "A5"
+            ]
+          ],
+          "s2": [
+            [
+              "A1",
+              "A2",
+              "A3"
+            ],
+            [
+              "C5",
+              "D5",
+              "E5"
+            ]
+          ],
+          "s3": [
+            [
+              "B2",
+              "C2",
+              "D2",
+              "E2"
+            ],
+            [
+              "B3",
+              "C3",
+              "D3",
+              "E3"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B5",
+              "C5"
+            ],
+            [
+              "C1",
+              "D1"
+            ]
+          ],
+          "s2": [
+            [
+              "A1",
+              "A2",
+              "A3"
+            ],
+            [
+              "B2",
+              "C2",
+              "D2"
+            ]
+          ],
+          "s3": [
+            [
+              "B4",
+              "C4",
+              "D4",
+              "E4"
+            ],
+            [
+              "B3",
+              "C3",
+              "D3",
+              "E3"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B5"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B4"
+        }
+      ]
+    },
+    {
+      "trial_id": "0002",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0002",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D4",
+            "D5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B2",
+            "C2",
+            "D2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A1",
+            "B1"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "B2",
+            "C2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B4",
+            "C4",
+            "D4",
+            "E4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D4",
+              "D5"
+            ],
+            [
+              "B1",
+              "C1"
+            ]
+          ],
+          "s2": [
+            [
+              "B2",
+              "C2",
+              "D2"
+            ],
+            [
+              "C3",
+              "C4",
+              "C5"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A1",
+              "B1"
+            ],
+            [
+              "D2",
+              "E2"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "B2",
+              "C2"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5"
+            ]
+          ],
+          "s3": [
+            [
+              "B4",
+              "C4",
+              "D4",
+              "E4"
+            ],
+            [
+              "A3",
+              "B3",
+              "C3",
+              "D3"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B4"
+        }
+      ]
+    },
+    {
+      "trial_id": "0003",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0003",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D3",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C3",
+            "C4",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "B1",
+            "C1",
+            "D1"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B4",
+            "C4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E3",
+            "E4",
+            "E5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A5",
+            "B5",
+            "C5",
+            "D5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D3",
+              "E3"
+            ],
+            [
+              "D2",
+              "E2"
+            ]
+          ],
+          "s2": [
+            [
+              "C3",
+              "C4",
+              "C5"
+            ],
+            [
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ],
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B4",
+              "C4"
+            ],
+            [
+              "B1",
+              "C1"
+            ]
+          ],
+          "s2": [
+            [
+              "E3",
+              "E4",
+              "E5"
+            ],
+            [
+              "C2",
+              "D2",
+              "E2"
+            ]
+          ],
+          "s3": [
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ],
+            [
+              "A3",
+              "B3",
+              "C3",
+              "D3"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D3",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C3",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "E3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A5"
+        }
+      ]
+    },
+    {
+      "trial_id": "0004",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0004",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B5",
+            "C5",
+            "D5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D4",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "B1",
+            "C1",
+            "D1"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A1",
+              "A2"
+            ],
+            [
+              "A3",
+              "A4"
+            ]
+          ],
+          "s2": [
+            [
+              "B5",
+              "C5",
+              "D5"
+            ],
+            [
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ],
+          "s3": [
+            [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "D4",
+              "E4"
+            ],
+            [
+              "C5",
+              "D5"
+            ]
+          ],
+          "s2": [
+            [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            [
+              "A4",
+              "B4",
+              "C4"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ],
+            [
+              "A3",
+              "B3",
+              "C3",
+              "D3"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "D4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B5",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "C1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0005",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0005",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A2",
+            "B2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A5",
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B4",
+            "C4",
+            "D4",
+            "E4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E1",
+            "E2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C2",
+            "C3",
+            "C4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B2",
+            "B3",
+            "B4",
+            "B5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A2",
+              "B2"
+            ],
+            [
+              "D5",
+              "E5"
+            ]
+          ],
+          "s2": [
+            [
+              "A5",
+              "B5",
+              "C5"
+            ],
+            [
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ],
+          "s3": [
+            [
+              "B4",
+              "C4",
+              "D4",
+              "E4"
+            ],
+            [
+              "B3",
+              "C3",
+              "D3",
+              "E3"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "E1",
+              "E2"
+            ],
+            [
+              "C1",
+              "D1"
+            ]
+          ],
+          "s2": [
+            [
+              "C2",
+              "C3",
+              "C4"
+            ],
+            [
+              "D2",
+              "D3",
+              "D4"
+            ]
+          ],
+          "s3": [
+            [
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ],
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A5",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B4",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0006",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0006",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B2",
+            "C2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B1",
+            "C1",
+            "D1"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A3",
+            "B3",
+            "C3",
+            "D3"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E1",
+            "E2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C5",
+            "D5",
+            "E5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B2",
+              "C2"
+            ],
+            [
+              "C4",
+              "D4"
+            ]
+          ],
+          "s2": [
+            [
+              "B1",
+              "C1",
+              "D1"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3"
+            ]
+          ],
+          "s3": [
+            [
+              "A3",
+              "B3",
+              "C3",
+              "D3"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "E1",
+              "E2"
+            ],
+            [
+              "C4",
+              "D4"
+            ]
+          ],
+          "s2": [
+            [
+              "C5",
+              "D5",
+              "E5"
+            ],
+            [
+              "C3",
+              "D3",
+              "E3"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C5"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A3",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0007",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0007",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A5",
+            "B5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B1",
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "A3",
+            "A4",
+            "A5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A5",
+              "B5"
+            ],
+            [
+              "C5",
+              "D5"
+            ]
+          ],
+          "s2": [
+            [
+              "A1",
+              "A2",
+              "A3"
+            ],
+            [
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ],
+          "s3": [
+            [
+              "D1",
+              "D2",
+              "D3",
+              "D4"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B5",
+              "C5"
+            ],
+            [
+              "D1",
+              "E1"
+            ]
+          ],
+          "s2": [
+            [
+              "B1",
+              "B2",
+              "B3"
+            ],
+            [
+              "C1",
+              "C2",
+              "C3"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A5",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B5"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "B1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0008",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0008",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D4",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C3",
+            "D3",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B5",
+            "C5",
+            "D5",
+            "E5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D3",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B3",
+            "B4",
+            "B5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B2",
+            "C2",
+            "D2",
+            "E2"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D4",
+              "E4"
+            ],
+            [
+              "B3",
+              "B4"
+            ]
+          ],
+          "s2": [
+            [
+              "C3",
+              "D3",
+              "E3"
+            ],
+            [
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ],
+          "s3": [
+            [
+              "B5",
+              "C5",
+              "D5",
+              "E5"
+            ],
+            [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "D3",
+              "E3"
+            ],
+            [
+              "E4",
+              "E5"
+            ]
+          ],
+          "s2": [
+            [
+              "B3",
+              "B4",
+              "B5"
+            ],
+            [
+              "C1",
+              "D1",
+              "E1"
+            ]
+          ],
+          "s3": [
+            [
+              "B2",
+              "C2",
+              "D2",
+              "E2"
+            ],
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "D3"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C3",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B5",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0009",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0009",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B3",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A5",
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C5",
+            "D5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C2",
+            "D2",
+            "E2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A4",
+            "B4",
+            "C4",
+            "D4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B3",
+              "B4"
+            ],
+            [
+              "B1",
+              "C1"
+            ]
+          ],
+          "s2": [
+            [
+              "A5",
+              "B5",
+              "C5"
+            ],
+            [
+              "D3",
+              "D4",
+              "D5"
+            ]
+          ],
+          "s3": [
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ],
+            [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "C5",
+              "D5"
+            ],
+            [
+              "A5",
+              "B5"
+            ]
+          ],
+          "s2": [
+            [
+              "C2",
+              "D2",
+              "E2"
+            ],
+            [
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ],
+          "s3": [
+            [
+              "A4",
+              "B4",
+              "C4",
+              "D4"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B3",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "C5"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A5",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "E2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A4"
+        }
+      ]
+    },
+    {
+      "trial_id": "0010",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0010",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B3",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "E1",
+            "E2",
+            "E3",
+            "E4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C1",
+            "D1"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B3",
+            "B4",
+            "B5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "B2",
+            "C2",
+            "D2"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B3",
+              "B4"
+            ],
+            [
+              "A1",
+              "B1"
+            ]
+          ],
+          "s2": [
+            [
+              "D1",
+              "D2",
+              "D3"
+            ],
+            [
+              "C2",
+              "C3",
+              "C4"
+            ]
+          ],
+          "s3": [
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "C1",
+              "D1"
+            ],
+            [
+              "D3",
+              "D4"
+            ]
+          ],
+          "s2": [
+            [
+              "B3",
+              "B4",
+              "B5"
+            ],
+            [
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B3",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "C1"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "E1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0011",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0011",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B4",
+            "C4",
+            "D4",
+            "E4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B4",
+            "B5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C5",
+            "D5",
+            "E5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "B2",
+            "C2",
+            "D2"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D2",
+              "D3"
+            ],
+            [
+              "B2",
+              "C2"
+            ]
+          ],
+          "s2": [
+            [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            [
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ],
+          "s3": [
+            [
+              "B4",
+              "C4",
+              "D4",
+              "E4"
+            ],
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B4",
+              "B5"
+            ],
+            [
+              "A4",
+              "A5"
+            ]
+          ],
+          "s2": [
+            [
+              "C5",
+              "D5",
+              "E5"
+            ],
+            [
+              "B3",
+              "C3",
+              "D3"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "E1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C5"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B4",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0012",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0012",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C4",
+            "D4",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B3",
+            "C3",
+            "D3",
+            "E3"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B2",
+            "C2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A4",
+            "B4",
+            "C4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B5",
+            "C5",
+            "D5",
+            "E5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B5",
+              "C5"
+            ],
+            [
+              "D5",
+              "E5"
+            ]
+          ],
+          "s2": [
+            [
+              "C4",
+              "D4",
+              "E4"
+            ],
+            [
+              "A2",
+              "B2",
+              "C2"
+            ]
+          ],
+          "s3": [
+            [
+              "B3",
+              "C3",
+              "D3",
+              "E3"
+            ],
+            [
+              "B1",
+              "C1",
+              "D1",
+              "E1"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B2",
+              "C2"
+            ],
+            [
+              "D3",
+              "D4"
+            ]
+          ],
+          "s2": [
+            [
+              "A4",
+              "B4",
+              "C4"
+            ],
+            [
+              "A3",
+              "B3",
+              "C3"
+            ]
+          ],
+          "s3": [
+            [
+              "B5",
+              "C5",
+              "D5",
+              "E5"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B5",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B2"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C4",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A4"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B3",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B5"
+        }
+      ]
+    },
+    {
+      "trial_id": "0013",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0013",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A4",
+            "A5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C1",
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B5",
+              "C5"
+            ],
+            [
+              "C2",
+              "C3"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3"
+            ]
+          ],
+          "s3": [
+            [
+              "D1",
+              "D2",
+              "D3",
+              "D4"
+            ],
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A4",
+              "A5"
+            ],
+            [
+              "E2",
+              "E3"
+            ]
+          ],
+          "s2": [
+            [
+              "C1",
+              "C2",
+              "C3"
+            ],
+            [
+              "C5",
+              "D5",
+              "E5"
+            ]
+          ],
+          "s3": [
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ],
+            [
+              "D1",
+              "D2",
+              "D3",
+              "D4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B5",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0014",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0014",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B5",
+            "C5",
+            "D5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "A3",
+            "A4",
+            "A5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C3",
+            "C4",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D2",
+            "D3",
+            "D4",
+            "D5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B2",
+              "B3"
+            ],
+            [
+              "C1",
+              "C2"
+            ]
+          ],
+          "s2": [
+            [
+              "B5",
+              "C5",
+              "D5"
+            ],
+            [
+              "D2",
+              "D3",
+              "D4"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A1",
+              "A2"
+            ],
+            [
+              "A3",
+              "A4"
+            ]
+          ],
+          "s2": [
+            [
+              "C3",
+              "C4",
+              "C5"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3"
+            ]
+          ],
+          "s3": [
+            [
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ],
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B5",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "D2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0015",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0015",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A4",
+            "B4",
+            "C4",
+            "D4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D4",
+            "D5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "B2",
+            "C2",
+            "D2"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D2",
+              "D3"
+            ],
+            [
+              "B2",
+              "B3"
+            ]
+          ],
+          "s2": [
+            [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            [
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ],
+          "s3": [
+            [
+              "A4",
+              "B4",
+              "C4",
+              "D4"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "D4",
+              "D5"
+            ],
+            [
+              "B1",
+              "C1"
+            ]
+          ],
+          "s2": [
+            [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ],
+            [
+              "A3",
+              "B3",
+              "C3",
+              "D3"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "D4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "E1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A4",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0016",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0016",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A2",
+            "B2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C1",
+            "D1",
+            "E1"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A5",
+            "B5",
+            "C5",
+            "D5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C4",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "E1",
+            "E2",
+            "E3",
+            "E4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A2",
+              "B2"
+            ],
+            [
+              "E2",
+              "E3"
+            ]
+          ],
+          "s2": [
+            [
+              "C1",
+              "D1",
+              "E1"
+            ],
+            [
+              "B4",
+              "C4",
+              "D4"
+            ]
+          ],
+          "s3": [
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ],
+            [
+              "A3",
+              "B3",
+              "C3",
+              "D3"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "C4",
+              "C5"
+            ],
+            [
+              "C1",
+              "D1"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "D2",
+              "D3",
+              "D4"
+            ]
+          ],
+          "s3": [
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "C4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A5",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0017",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0017",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A1",
+            "B1"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B2",
+            "B3",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A4",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "D3",
+            "D4",
+            "D5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "B1",
+            "C1",
+            "D1"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A1",
+              "B1"
+            ],
+            [
+              "D4",
+              "D5"
+            ]
+          ],
+          "s2": [
+            [
+              "B2",
+              "B3",
+              "B4"
+            ],
+            [
+              "C2",
+              "C3",
+              "C4"
+            ]
+          ],
+          "s3": [
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ],
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A4",
+              "B4"
+            ],
+            [
+              "A5",
+              "B5"
+            ]
+          ],
+          "s2": [
+            [
+              "D3",
+              "D4",
+              "D5"
+            ],
+            [
+              "C3",
+              "C4",
+              "C5"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ],
+            [
+              "B2",
+              "C2",
+              "D2",
+              "E2"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "D3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "E2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0018",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0018",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C3",
+            "C4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C1",
+            "D1",
+            "E1"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "B2",
+            "C2",
+            "D2"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C1",
+            "D1"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A5",
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B4",
+            "C4",
+            "D4",
+            "E4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "C3",
+              "C4"
+            ],
+            [
+              "B4",
+              "B5"
+            ]
+          ],
+          "s2": [
+            [
+              "C1",
+              "D1",
+              "E1"
+            ],
+            [
+              "D3",
+              "D4",
+              "D5"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "C1",
+              "D1"
+            ],
+            [
+              "E2",
+              "E3"
+            ]
+          ],
+          "s2": [
+            [
+              "A5",
+              "B5",
+              "C5"
+            ],
+            [
+              "A3",
+              "B3",
+              "C3"
+            ]
+          ],
+          "s3": [
+            [
+              "B4",
+              "C4",
+              "D4",
+              "E4"
+            ],
+            [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "C3",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "C1"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A5"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B4"
+        }
+      ]
+    },
+    {
+      "trial_id": "0019",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0019",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C4",
+            "D4",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B2",
+            "C2",
+            "D2",
+            "E2"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D2",
+            "E2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B3",
+            "C3",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A1",
+              "A2"
+            ],
+            [
+              "C3",
+              "D3"
+            ]
+          ],
+          "s2": [
+            [
+              "C4",
+              "D4",
+              "E4"
+            ],
+            [
+              "B3",
+              "B4",
+              "B5"
+            ]
+          ],
+          "s3": [
+            [
+              "B2",
+              "C2",
+              "D2",
+              "E2"
+            ],
+            [
+              "B1",
+              "C1",
+              "D1",
+              "E1"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "D2",
+              "E2"
+            ],
+            [
+              "C1",
+              "D1"
+            ]
+          ],
+          "s2": [
+            [
+              "B3",
+              "C3",
+              "D3"
+            ],
+            [
+              "C4",
+              "D4",
+              "E4"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "D2"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C4",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0020",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0020",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C5",
+            "D5",
+            "E5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B3",
+            "C3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B1",
+            "C1",
+            "D1"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A4",
+            "B4",
+            "C4",
+            "D4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D1",
+              "D2"
+            ],
+            [
+              "B1",
+              "C1"
+            ]
+          ],
+          "s2": [
+            [
+              "C5",
+              "D5",
+              "E5"
+            ],
+            [
+              "C3",
+              "D3",
+              "E3"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B3",
+              "C3"
+            ],
+            [
+              "A2",
+              "B2"
+            ]
+          ],
+          "s2": [
+            [
+              "B1",
+              "C1",
+              "D1"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5"
+            ]
+          ],
+          "s3": [
+            [
+              "A4",
+              "B4",
+              "C4",
+              "D4"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C5",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "B1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A4"
+        }
+      ]
+    },
+    {
+      "trial_id": "0021",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0021",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B4",
+            "C4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B2",
+            "C2",
+            "D2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B1",
+            "C1",
+            "D1",
+            "E1"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D2",
+            "E2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A5",
+            "B5",
+            "C5",
+            "D5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B4",
+              "C4"
+            ],
+            [
+              "C3",
+              "D3"
+            ]
+          ],
+          "s2": [
+            [
+              "B2",
+              "C2",
+              "D2"
+            ],
+            [
+              "A1",
+              "A2",
+              "A3"
+            ]
+          ],
+          "s3": [
+            [
+              "B1",
+              "C1",
+              "D1",
+              "E1"
+            ],
+            [
+              "B5",
+              "C5",
+              "D5",
+              "E5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "D2",
+              "E2"
+            ],
+            [
+              "B2",
+              "C2"
+            ]
+          ],
+          "s2": [
+            [
+              "A1",
+              "A2",
+              "A3"
+            ],
+            [
+              "C1",
+              "D1",
+              "E1"
+            ]
+          ],
+          "s3": [
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ],
+            [
+              "A4",
+              "B4",
+              "C4",
+              "D4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "D2"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A5"
+        }
+      ]
+    },
+    {
+      "trial_id": "0022",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0022",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A5",
+            "B5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D2",
+            "D3",
+            "D4",
+            "D5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B2",
+            "B3",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "B1",
+            "C1",
+            "D1"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A5",
+              "B5"
+            ],
+            [
+              "A3",
+              "B3"
+            ]
+          ],
+          "s2": [
+            [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            [
+              "C3",
+              "C4",
+              "C5"
+            ]
+          ],
+          "s3": [
+            [
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "E2",
+              "E3"
+            ],
+            [
+              "C2",
+              "C3"
+            ]
+          ],
+          "s2": [
+            [
+              "B2",
+              "B3",
+              "B4"
+            ],
+            [
+              "A2",
+              "A3",
+              "A4"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A5",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "E2"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "E1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "B2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "D2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0023",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0023",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E4",
+            "E5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "B2",
+            "C2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B5",
+            "C5",
+            "D5",
+            "E5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "E4",
+              "E5"
+            ],
+            [
+              "C5",
+              "D5"
+            ]
+          ],
+          "s2": [
+            [
+              "D1",
+              "D2",
+              "D3"
+            ],
+            [
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ],
+          "s3": [
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ],
+            [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "D2",
+              "D3"
+            ],
+            [
+              "B4",
+              "C4"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "B2",
+              "C2"
+            ],
+            [
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ],
+          "s3": [
+            [
+              "B5",
+              "C5",
+              "D5",
+              "E5"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "E4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "D2"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B5"
+        }
+      ]
+    },
+    {
+      "trial_id": "0024",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0024",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D4",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B2",
+            "B3",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "A3",
+            "A4",
+            "A5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B3",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "B2",
+            "C2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "B1",
+            "C1",
+            "D1"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D4",
+              "E4"
+            ],
+            [
+              "A1",
+              "B1"
+            ]
+          ],
+          "s2": [
+            [
+              "B2",
+              "B3",
+              "B4"
+            ],
+            [
+              "C1",
+              "D1",
+              "E1"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ],
+            [
+              "C2",
+              "C3",
+              "C4",
+              "C5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B3",
+              "B4"
+            ],
+            [
+              "C4",
+              "C5"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "B2",
+              "C2"
+            ],
+            [
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0025",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0025",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E4",
+            "E5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "B2",
+            "C2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B1",
+            "C1",
+            "D1",
+            "E1"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D3",
+            "D4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A3",
+            "A4",
+            "A5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "E1",
+            "E2",
+            "E3",
+            "E4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "E4",
+              "E5"
+            ],
+            [
+              "C3",
+              "C4"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "B2",
+              "C2"
+            ],
+            [
+              "D2",
+              "D3",
+              "D4"
+            ]
+          ],
+          "s3": [
+            [
+              "B1",
+              "C1",
+              "D1",
+              "E1"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "D3",
+              "D4"
+            ],
+            [
+              "D1",
+              "D2"
+            ]
+          ],
+          "s2": [
+            [
+              "A3",
+              "A4",
+              "A5"
+            ],
+            [
+              "C3",
+              "C4",
+              "C5"
+            ]
+          ],
+          "s3": [
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "E4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "D3"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0026",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0026",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A1",
+            "B1"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "D3",
+            "D4",
+            "D5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "C2",
+            "C3",
+            "C4",
+            "C5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A4",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E2",
+            "E3",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "B2",
+            "C2",
+            "D2"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A1",
+              "B1"
+            ],
+            [
+              "B2",
+              "B3"
+            ]
+          ],
+          "s2": [
+            [
+              "D3",
+              "D4",
+              "D5"
+            ],
+            [
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ],
+          "s3": [
+            [
+              "C2",
+              "C3",
+              "C4",
+              "C5"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A4",
+              "B4"
+            ],
+            [
+              "D1",
+              "E1"
+            ]
+          ],
+          "s2": [
+            [
+              "E2",
+              "E3",
+              "E4"
+            ],
+            [
+              "A3",
+              "B3",
+              "C3"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "B2",
+              "C2",
+              "D2"
+            ],
+            [
+              "B5",
+              "C5",
+              "D5",
+              "E5"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "D3",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "E2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "C2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0027",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0027",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D4",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C5",
+            "D5",
+            "E5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A2",
+            "B2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C3",
+            "D3",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A5",
+            "B5",
+            "C5",
+            "D5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D4",
+              "E4"
+            ],
+            [
+              "D2",
+              "D3"
+            ]
+          ],
+          "s2": [
+            [
+              "C5",
+              "D5",
+              "E5"
+            ],
+            [
+              "B3",
+              "B4",
+              "B5"
+            ]
+          ],
+          "s3": [
+            [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ],
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A2",
+              "B2"
+            ],
+            [
+              "D1",
+              "D2"
+            ]
+          ],
+          "s2": [
+            [
+              "C3",
+              "D3",
+              "E3"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1"
+            ]
+          ],
+          "s3": [
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ],
+            [
+              "A4",
+              "B4",
+              "C4",
+              "D4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C5",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "C1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A5"
+        }
+      ]
+    },
+    {
+      "trial_id": "0028",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0028",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A3",
+            "A4",
+            "A5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C4",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B2",
+            "B3",
+            "B4",
+            "B5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B2",
+              "B3"
+            ],
+            [
+              "A1",
+              "B1"
+            ]
+          ],
+          "s2": [
+            [
+              "A3",
+              "A4",
+              "A5"
+            ],
+            [
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ],
+          "s3": [
+            [
+              "D1",
+              "D2",
+              "D3",
+              "D4"
+            ],
+            [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "C4",
+              "C5"
+            ],
+            [
+              "A1",
+              "B1"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "C1",
+              "C2",
+              "C3"
+            ]
+          ],
+          "s3": [
+            [
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ],
+            [
+              "D1",
+              "D2",
+              "D3",
+              "D4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "C4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A3",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0029",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0029",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C4",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A3",
+            "A4",
+            "A5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B3",
+            "C3",
+            "D3",
+            "E3"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C4",
+            "D4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A5",
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "E1",
+            "E2",
+            "E3",
+            "E4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "C4",
+              "C5"
+            ],
+            [
+              "D4",
+              "E4"
+            ]
+          ],
+          "s2": [
+            [
+              "A3",
+              "A4",
+              "A5"
+            ],
+            [
+              "C1",
+              "D1",
+              "E1"
+            ]
+          ],
+          "s3": [
+            [
+              "B3",
+              "C3",
+              "D3",
+              "E3"
+            ],
+            [
+              "B2",
+              "C2",
+              "D2",
+              "E2"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "C4",
+              "D4"
+            ],
+            [
+              "A2",
+              "A3"
+            ]
+          ],
+          "s2": [
+            [
+              "A5",
+              "B5",
+              "C5"
+            ],
+            [
+              "B3",
+              "C3",
+              "D3"
+            ]
+          ],
+          "s3": [
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "C4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "C4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A3",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A5"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B3",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0030",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0030",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D4",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E3",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B3",
+            "B4",
+            "B5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "C1",
+            "C2",
+            "C3",
+            "C4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D4",
+              "E4"
+            ],
+            [
+              "D1",
+              "D2"
+            ]
+          ],
+          "s2": [
+            [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            [
+              "C1",
+              "C2",
+              "C3"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "E3",
+              "E4"
+            ],
+            [
+              "B1",
+              "B2"
+            ]
+          ],
+          "s2": [
+            [
+              "B3",
+              "B4",
+              "B5"
+            ],
+            [
+              "D2",
+              "D3",
+              "D4"
+            ]
+          ],
+          "s3": [
+            [
+              "C1",
+              "C2",
+              "C3",
+              "C4"
+            ],
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D4",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "E3"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "E1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "C1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0031",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0031",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B4",
+            "C4",
+            "D4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B1",
+            "C1",
+            "D1",
+            "E1"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B3",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A5",
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A2",
+              "A3"
+            ],
+            [
+              "C3",
+              "D3"
+            ]
+          ],
+          "s2": [
+            [
+              "B4",
+              "C4",
+              "D4"
+            ],
+            [
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ],
+          "s3": [
+            [
+              "B1",
+              "C1",
+              "D1",
+              "E1"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B3",
+              "B4"
+            ],
+            [
+              "D5",
+              "E5"
+            ]
+          ],
+          "s2": [
+            [
+              "A5",
+              "B5",
+              "C5"
+            ],
+            [
+              "A2",
+              "B2",
+              "C2"
+            ]
+          ],
+          "s3": [
+            [
+              "D1",
+              "D2",
+              "D3",
+              "D4"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B4",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A5"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "D1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0032",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0032",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C3",
+            "C4",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D2",
+            "D3",
+            "D4",
+            "D5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A2",
+            "B2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C1",
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D2",
+            "D3",
+            "D4",
+            "D5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A1",
+              "A2"
+            ],
+            [
+              "E2",
+              "E3"
+            ]
+          ],
+          "s2": [
+            [
+              "C3",
+              "C4",
+              "C5"
+            ],
+            [
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ],
+          "s3": [
+            [
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ],
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A2",
+              "B2"
+            ],
+            [
+              "B5",
+              "C5"
+            ]
+          ],
+          "s2": [
+            [
+              "C1",
+              "C2",
+              "C3"
+            ],
+            [
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ],
+          "s3": [
+            [
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "C3",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "D2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "D2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0033",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0033",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B4",
+            "C4",
+            "D4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B2",
+            "C2",
+            "D2",
+            "E2"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A5",
+            "B5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "B1",
+            "B2",
+            "B3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B5",
+              "C5"
+            ],
+            [
+              "E4",
+              "E5"
+            ]
+          ],
+          "s2": [
+            [
+              "B4",
+              "C4",
+              "D4"
+            ],
+            [
+              "C1",
+              "D1",
+              "E1"
+            ]
+          ],
+          "s3": [
+            [
+              "B2",
+              "C2",
+              "D2",
+              "E2"
+            ],
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A5",
+              "B5"
+            ],
+            [
+              "C1",
+              "C2"
+            ]
+          ],
+          "s2": [
+            [
+              "B1",
+              "B2",
+              "B3"
+            ],
+            [
+              "C5",
+              "D5",
+              "E5"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "B4",
+              "C4",
+              "D4",
+              "E4"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B5",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A5"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "B4",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "B1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0034",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0034",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B3",
+            "B4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C3",
+            "C4",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D1",
+            "D2",
+            "D3",
+            "D4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B5",
+              "C5"
+            ],
+            [
+              "D4",
+              "D5"
+            ]
+          ],
+          "s2": [
+            [
+              "D1",
+              "D2",
+              "D3"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ],
+          "s3": [
+            [
+              "A1",
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "B1",
+              "B2",
+              "B3",
+              "B4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "B3",
+              "B4"
+            ],
+            [
+              "A1",
+              "B1"
+            ]
+          ],
+          "s2": [
+            [
+              "C3",
+              "C4",
+              "C5"
+            ],
+            [
+              "A2",
+              "B2",
+              "C2"
+            ]
+          ],
+          "s3": [
+            [
+              "D1",
+              "D2",
+              "D3",
+              "D4"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B5",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C3"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "D1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0035",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0035",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B4",
+            "C4",
+            "D4",
+            "E4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E1",
+            "E2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "B2",
+            "C2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B3",
+            "C3",
+            "D3",
+            "E3"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "E2",
+              "E3"
+            ],
+            [
+              "B3",
+              "C3"
+            ]
+          ],
+          "s2": [
+            [
+              "A1",
+              "A2",
+              "A3"
+            ],
+            [
+              "C1",
+              "D1",
+              "E1"
+            ]
+          ],
+          "s3": [
+            [
+              "B4",
+              "C4",
+              "D4",
+              "E4"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "E1",
+              "E2"
+            ],
+            [
+              "A4",
+              "A5"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "B2",
+              "C2"
+            ],
+            [
+              "B5",
+              "C5",
+              "D5"
+            ]
+          ],
+          "s3": [
+            [
+              "B3",
+              "C3",
+              "D3",
+              "E3"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "E2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B4",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        }
+      ]
+    },
+    {
+      "trial_id": "0036",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0036",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B2",
+            "B3",
+            "B4",
+            "B5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A2",
+            "B2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "C2",
+            "C3",
+            "C4",
+            "C5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "A2",
+              "A3"
+            ],
+            [
+              "A1",
+              "B1"
+            ]
+          ],
+          "s2": [
+            [
+              "D1",
+              "D2",
+              "D3"
+            ],
+            [
+              "C5",
+              "D5",
+              "E5"
+            ]
+          ],
+          "s3": [
+            [
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ],
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A2",
+              "B2"
+            ],
+            [
+              "A3",
+              "B3"
+            ]
+          ],
+          "s2": [
+            [
+              "D1",
+              "D2",
+              "D3"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1"
+            ]
+          ],
+          "s3": [
+            [
+              "C2",
+              "C3",
+              "C4",
+              "C5"
+            ],
+            [
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "D1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "C2"
+        }
+      ]
+    },
+    {
+      "trial_id": "0037",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0037",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "E3",
+            "E4"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "D2",
+            "D3",
+            "D4",
+            "D5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A3",
+            "B3"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A4",
+            "B4",
+            "C4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "E1",
+            "E2",
+            "E3",
+            "E4"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "E3",
+              "E4"
+            ],
+            [
+              "C4",
+              "C5"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "B3",
+              "B4",
+              "B5"
+            ]
+          ],
+          "s3": [
+            [
+              "D2",
+              "D3",
+              "D4",
+              "D5"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A3",
+              "B3"
+            ],
+            [
+              "D3",
+              "D4"
+            ]
+          ],
+          "s2": [
+            [
+              "A4",
+              "B4",
+              "C4"
+            ],
+            [
+              "A5",
+              "B5",
+              "C5"
+            ]
+          ],
+          "s3": [
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "E3",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A3"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A2",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A4"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "D2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "E1"
+        }
+      ]
+    },
+    {
+      "trial_id": "0038",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0038",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A1",
+            "B1",
+            "C1"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "C2",
+            "C3",
+            "C4",
+            "C5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "A5",
+            "B5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C2",
+            "D2",
+            "E2"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A3",
+            "B3",
+            "C3",
+            "D3"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "D1",
+              "D2"
+            ],
+            [
+              "A2",
+              "A3"
+            ]
+          ],
+          "s2": [
+            [
+              "A1",
+              "B1",
+              "C1"
+            ],
+            [
+              "D3",
+              "D4",
+              "D5"
+            ]
+          ],
+          "s3": [
+            [
+              "C2",
+              "C3",
+              "C4",
+              "C5"
+            ],
+            [
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "A5",
+              "B5"
+            ],
+            [
+              "A2",
+              "B2"
+            ]
+          ],
+          "s2": [
+            [
+              "C2",
+              "D2",
+              "E2"
+            ],
+            [
+              "B4",
+              "C4",
+              "D4"
+            ]
+          ],
+          "s3": [
+            [
+              "A3",
+              "B3",
+              "C3",
+              "D3"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "A5"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "A1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "C2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A3"
+        }
+      ]
+    },
+    {
+      "trial_id": "0039",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0039",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "B5",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "E1",
+            "E2",
+            "E3",
+            "E4"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "D4",
+            "D5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "A2",
+            "A3",
+            "A4"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B3",
+            "C3",
+            "D3",
+            "E3"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "B5",
+              "C5"
+            ],
+            [
+              "B1",
+              "B2"
+            ]
+          ],
+          "s2": [
+            [
+              "D1",
+              "D2",
+              "D3"
+            ],
+            [
+              "C2",
+              "C3",
+              "C4"
+            ]
+          ],
+          "s3": [
+            [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "D4",
+              "D5"
+            ],
+            [
+              "B4",
+              "B5"
+            ]
+          ],
+          "s2": [
+            [
+              "A2",
+              "A3",
+              "A4"
+            ],
+            [
+              "B2",
+              "C2",
+              "D2"
+            ]
+          ],
+          "s3": [
+            [
+              "B3",
+              "C3",
+              "D3",
+              "E3"
+            ],
+            [
+              "A1",
+              "B1",
+              "C1",
+              "D1"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "B5",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "D4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "D1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "E1",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "B3"
+        }
+      ]
+    },
+    {
+      "trial_id": "0040",
+      "board_size": 5,
+      "layout_seed": 47,
+      "trial_seed": "47:0040",
+      "p1_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C1",
+            "D1"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "B2",
+            "B3",
+            "B4",
+            "B5"
+          ]
+        }
+      ],
+      "p2_layout": [
+        {
+          "ship_id": "s1",
+          "length": 2,
+          "cells": [
+            "C4",
+            "C5"
+          ]
+        },
+        {
+          "ship_id": "s2",
+          "length": 3,
+          "cells": [
+            "C1",
+            "D1",
+            "E1"
+          ]
+        },
+        {
+          "ship_id": "s3",
+          "length": 4,
+          "cells": [
+            "A2",
+            "A3",
+            "A4",
+            "A5"
+          ]
+        }
+      ],
+      "branch_candidates": {
+        "p1": {
+          "s1": [
+            [
+              "C1",
+              "D1"
+            ],
+            [
+              "D3",
+              "D4"
+            ]
+          ],
+          "s2": [
+            [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            [
+              "C2",
+              "C3",
+              "C4"
+            ]
+          ],
+          "s3": [
+            [
+              "B2",
+              "B3",
+              "B4",
+              "B5"
+            ],
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ]
+          ]
+        },
+        "p2": {
+          "s1": [
+            [
+              "C4",
+              "C5"
+            ],
+            [
+              "D4",
+              "D5"
+            ]
+          ],
+          "s2": [
+            [
+              "C1",
+              "D1",
+              "E1"
+            ],
+            [
+              "C2",
+              "D2",
+              "E2"
+            ]
+          ],
+          "s3": [
+            [
+              "A2",
+              "A3",
+              "A4",
+              "A5"
+            ],
+            [
+              "B3",
+              "C3",
+              "D3",
+              "E3"
+            ]
+          ]
+        }
+      },
+      "link_candidates": [
+        {
+          "p1_ship_id": "s1",
+          "p1_segment_index": 0,
+          "p1_coord": "C1",
+          "p2_ship_id": "s1",
+          "p2_segment_index": 0,
+          "p2_coord": "C4"
+        },
+        {
+          "p1_ship_id": "s2",
+          "p1_segment_index": 0,
+          "p1_coord": "E1",
+          "p2_ship_id": "s2",
+          "p2_segment_index": 0,
+          "p2_coord": "C1"
+        },
+        {
+          "p1_ship_id": "s3",
+          "p1_segment_index": 0,
+          "p1_coord": "B2",
+          "p2_ship_id": "s3",
+          "p2_segment_index": 0,
+          "p2_coord": "A2"
+        }
+      ]
+    }
+  ]
+}

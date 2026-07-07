@@ -1,0 +1,25 @@
+board,policy,level,L0_baseline_mean_terminal_turns,p_0.25_mean_terminal_turns,p_0.50_mean_terminal_turns,p_0.75_mean_terminal_turns
+5x5,Random,L1,22.43,46.89,31.62,25.48
+5x5,Random,L2,22.43,45.73,31.14,25.81
+5x5,Random,L3,22.43,40.24,28.88,23.11
+5x5,Checkerboard + follow-up,L1,17.65,40.77,25.29,20.31
+5x5,Checkerboard + follow-up,L2,17.65,39.83,25.38,20.64
+5x5,Checkerboard + follow-up,L3,17.65,37.15,22.43,18.88
+5x5,Belief-state,L1,16.55,38.21,23.94,19.14
+5x5,Belief-state,L2,16.55,39.62,23.50,18.77
+5x5,Belief-state,L3,16.55,33.59,20.79,16.44
+5x5,Greedy max-probability,L1,16.55,38.99,24.05,18.88
+5x5,Greedy max-probability,L2,16.55,39.33,23.65,18.59
+5x5,Greedy max-probability,L3,16.55,33.59,21.80,16.98
+10x10,Random,L1,88.10,121.36,104.06,95.00
+10x10,Random,L2,88.10,121.28,104.30,93.85
+10x10,Random,L3,88.10,115.06,100.55,88.12
+10x10,Checkerboard + follow-up,L1,41.48,66.11,50.25,44.21
+10x10,Checkerboard + follow-up,L2,41.48,68.14,54.52,47.23
+10x10,Checkerboard + follow-up,L3,41.48,63.81,51.58,46.29
+10x10,Belief-state,L1,40.80,66.08,49.49,43.74
+10x10,Belief-state,L2,40.80,65.45,47.77,42.12
+10x10,Belief-state,L3,40.80,60.94,46.46,40.88
+10x10,Greedy max-probability,L1,40.80,64.16,49.09,43.64
+10x10,Greedy max-probability,L2,40.80,66.88,51.00,43.54
+10x10,Greedy max-probability,L3,40.80,58.88,43.77,40.59

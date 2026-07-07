@@ -1,0 +1,25 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "initial_normalizes_to_1",
+      "passed": true
+    },
+    {
+      "check": "miss_removes_impossible_states",
+      "passed": true
+    },
+    {
+      "check": "branch_resolution_matches_selected_branch",
+      "passed": true
+    },
+    {
+      "check": "belief_selects_highest_scoring_legal_coordinate",
+      "passed": true,
+      "target": "B2",
+      "score": 0.06,
+      "tie_count": 2,
+      "tie_break": "lexicographic"
+    }
+  ]
+}
